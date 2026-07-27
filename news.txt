@@ -1,3 +1,13 @@
+Version 1.0.9.250 (27/07/26)
+* Fixed bug reloading game and the bulkhead doors stayed close.
+* Re-enabled efficiency levers in Tech facility
+* Third person view for troop tranport and fake trader ship added in.
+* UI window scrolling arrows is now smoother.
+* Minor optimisation
+* Updated chat features
+
+----
+
 Version 1.0.9.244 (07/05/26)
 * Fixed bug with Executron starting game with CEO from a save.
 

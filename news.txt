@@ -1,3 +1,13 @@
+Version 1.0.9.252 (06/08/26)
+* Added new Base Upgrade button to Sandbox settings.
+* Fixed lasers not working at very low frame rates.
+* Fixed security doors not appearing in full tech sandbox setting.
+* Fixed bug where incorrect star system was assigned when exiting an escape pod.
+* Fixed power screen not updating correctly for clients when the CEO is AI.
+* Escape pod health set to 50.
+
+----
+
 Version 1.0.9.250 (27/07/26)
 * Fixed bug reloading game and the bulkhead doors stayed close.
 * Re-enabled efficiency levers in Tech facility

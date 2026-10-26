@@ -1,3 +1,21 @@
+Version 1.0.9.255 (22/10/26)
+* Fixed exploit where you could telebeam CEO directly out of chair
+* Fixed exploit where you could telebeam troops anywhere inside a building.
+* Fixed pulse based weapons having issues when flying very fast in shuttle.
+* Fixed issue with button pressing sometimes causing 2 terminals to activate.
+* Fixed a script error causing a small slowdown on some games.
+
+----
+
+Version 1.0.9.254 (02/09/26)
+* Fixed rare bug where unit goes invincible.
+* Fixed AI not constructing correct amount of shipyards in multiplayer games.
+* Fixed a button interaction bug where sometimes a button would remember the player if they were teleported away near it.
+
+There is also an announcement on the Steam store page about a new up and coming game.
+
+----
+
 Version 1.0.9.252 (06/08/26)
 * Added new Base Upgrade button to Sandbox settings.
 * Fixed lasers not working at very low frame rates.

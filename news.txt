@@ -1,4 +1,4 @@
-Just a heads up that we have a beta branch available with some big performance improvements if you want to check it out.
+Just a heads up that we have a beta branch available with some of the latest bug fixes and big performance improvements if you want to check it out.
 
 Version 1.0.9.255 (22/10/26)
 * Fixed exploit where you could telebeam CEO directly out of chair
